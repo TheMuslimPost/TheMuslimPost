@@ -1,16 +1,17 @@
-## Hi there 👋
+# MicroArticles
+---
+## Copyright and Licensing
 
-<!--
-**TheMuslimPost/TheMuslimPost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+© 2025 The Muslim Post. All Rights Reserved.
 
-Here are some ideas to get you started:
+The content of this repository is private and confidential. It is intended for viewing purposes only within the context of the live website. Unauthorized copying, modification, distribution, or use of any of the materials in this repository is strictly prohibited.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> [!IMPORTANT]
+> **Usage and Permissions**
+>
+> The content in this repository, including all articles, posts, and text, is for **reading purposes only**.
+>
+> -   **You may not** copy, modify, distribute, or republish any content from this repository.
+> -   **You may not** embed or use the content on any other website or application.
+>
+> All rights are reserved.
